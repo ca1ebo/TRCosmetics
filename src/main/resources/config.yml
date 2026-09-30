@@ -1,0 +1,21 @@
+config-version: 2
+messages:
+  success: '§2%item%을(를) 획득하였습니다.'
+  already-owned: '§c이미 보유하고 있는 치장 아이템입니다.'
+  invalid-cosmetic: ''
+  registration-failed: '§c치장 등록에 실패했습니다. 아이템은 소모되지 않았습니다.'
+
+admin-messages:
+  no-permission: '§c사용 권한이 없습니다.'
+  offline: '§c해당 유저가 오프라인입니다.'
+  mode-required: '§cMagicCosmetics의 permissions: false 설정이 필요합니다.'
+  invalid-id: '§c존재하지 않는 치장입니다: %id%'
+  already-owned: '§c%player%님은 %id% 치장을 이미 보유하고 있습니다.'
+  not-owned: '§c%player%님은 %id% 치장을 보유하고 있지 않습니다.'
+  list: '§a%player%님의 보유 치장 (%count%개): §f%ids%'
+  given: '§a%player%님에게 %id% 치장을 지급했습니다.'
+  removed: '§a%player%님의 %id% 치장을 회수했습니다.'
+  failed: '§c처리가 완료되지 않았습니다. 보유 상태를 확인해 주세요.'
+  reset-confirm: '§e30초 안에 /치장 초기화 %player% 확인 을 입력해 주세요. 현재 %count%개를 보유 중입니다.'
+  reset-done: '§a%player%님의 치장 %count%개를 회수했습니다. 남은 치장: %remaining%개'
+  error: '§c처리 중 오류가 발생했습니다. 보유 상태와 서버 로그를 확인해 주세요.'

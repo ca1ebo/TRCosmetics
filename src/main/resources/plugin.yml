@@ -1,0 +1,15 @@
+name: TRCosmetics
+main: kr.terre.cosmetics.TRCosmetics
+version: '${version}'
+api-version: '1.20'
+author: TeRRe
+depend:
+  - HQFramework
+  - ItemsAdder
+  - MagicCosmetics
+description: ItemsAdder 아이템으로 MagicCosmetics 치장을 직접 등록합니다.
+
+permissions:
+  trcosmetics.admin:
+    description: 치장 관리자 명령어 사용 권한
+    default: op
